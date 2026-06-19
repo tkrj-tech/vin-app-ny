@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vin-companion-tool.lovable.app/sitemap.xml

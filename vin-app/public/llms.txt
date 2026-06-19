@@ -1,0 +1,15 @@
+# Vinhjælpen
+
+> Dansk guide til vin: beregn hvor meget vin du skal bruge til festen, og find det perfekte vinmatch til maden.
+
+Vinhjælpen er en uafhængig vinguide på dansk. Vi hjælper dig med to ting: at planlægge mængden af vin til større fester (bryllup, reception, middag, helnatsfest), og at finde den rette vin – klassisk, budget eller et sommelier-alternativ – til konkrete retter.
+
+## Pages
+
+- [Forside](/): Festberegner og madmatch til vin.
+- [Sitemap](/sitemap.xml): Alle vin-til-retter sider.
+
+## Examples
+
+- [Vin til lasagne](/vin-til/lasagne): Anbefalede vine til lasagne.
+- [Vin til bøf](/vin-til/boef): Anbefalede vine til bøf.
